@@ -2,6 +2,7 @@ import { useState } from "react";
 import "./App.css";
 import Container from "./components/Container";
 import Header from "./components/Header";
+import SearchBar from "./components/SearchBar";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -9,6 +10,10 @@ function App() {
   return (
     <Container>
       <Header />
+      <h1 className="text-5xl font-primary font-bold m-12 text-center lg:m-16">
+        How's the sky looking today ?
+      </h1>
+      <SearchBar />
     </Container>
   );
 }

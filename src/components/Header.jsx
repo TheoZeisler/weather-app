@@ -4,7 +4,7 @@ import iconDropdown from "../assets/images/icon-dropdown.svg";
 
 export default function Header() {
   return (
-    <header className="flex justify-between items-center mb-6">
+    <header className="flex justify-between items-center">
       <img src={logo} alt="Weather Now" />
       <button className="bg-secondary px-3 py-1 rounded-md flex items-center gap-2">
         <img src={iconUnits} alt="Units" /> Units{" "}
