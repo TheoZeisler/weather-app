@@ -13,7 +13,9 @@ export default function WeatherStats() {
           key={i}
           className="bg-secondary rounded-xl p-5 gap-6 flex flex-col text-center"
         >
-          <p className="text-lg font-secondary leading-[120%]">{s.label}</p>
+          <p className="text-lg font-secondary leading-[120%] opacity-80">
+            {s.label}
+          </p>
           <p className="text-3xl font-light font-secondary">{s.value}</p>
         </div>
       ))}

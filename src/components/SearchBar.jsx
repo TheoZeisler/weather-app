@@ -12,7 +12,7 @@ export default function SearchBar() {
         <input
           type="text"
           placeholder="Search for a place..."
-          className="bg-secondary pl-16 py-4 rounded-md w-full text-xl"
+          className="bg-secondary pl-16 py-4 rounded-md w-full text-xl font-secondary"
         />
       </div>
       <button className="bg-tertiary px-6 py-4 rounded-md w-full md:w-auto text-xl font-secondary">

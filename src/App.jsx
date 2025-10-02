@@ -5,6 +5,7 @@ import Header from "./components/Header";
 import SearchBar from "./components/SearchBar";
 import CurrentWeatherCard from "./components/CurrentWeatherCard";
 import WeatherStats from "./components/WeatherStats";
+import DailyForecast from "./components/DailyForecast";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -18,6 +19,10 @@ function App() {
       <SearchBar />
       <CurrentWeatherCard />
       <WeatherStats />
+      <h2 className="mb-5 text-xl font-secondary font-semibold leading-[120%]">
+        Daily Forecast
+      </h2>
+      <DailyForecast />
     </Container>
   );
 }
