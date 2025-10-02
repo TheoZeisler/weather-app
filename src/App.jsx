@@ -4,6 +4,7 @@ import Container from "./components/Container";
 import Header from "./components/Header";
 import SearchBar from "./components/SearchBar";
 import CurrentWeatherCard from "./components/CurrentWeatherCard";
+import WeatherStats from "./components/WeatherStats";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -16,6 +17,7 @@ function App() {
       </h1>
       <SearchBar />
       <CurrentWeatherCard />
+      <WeatherStats />
     </Container>
   );
 }
