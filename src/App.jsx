@@ -3,6 +3,7 @@ import "./App.css";
 import Container from "./components/Container";
 import Header from "./components/Header";
 import SearchBar from "./components/SearchBar";
+import CurrentWeatherCard from "./components/CurrentWeatherCard";
 
 function App() {
   const [count, setCount] = useState(0);
@@ -14,6 +15,7 @@ function App() {
         How's the sky looking today ?
       </h1>
       <SearchBar />
+      <CurrentWeatherCard />
     </Container>
   );
 }
