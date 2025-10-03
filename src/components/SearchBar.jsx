@@ -3,7 +3,7 @@ import iconSearch from "../assets/images/icon-search.svg";
 export default function SearchBar() {
   return (
     <div className="flex flex-col md:flex-row justify-center gap-3 mb-8 md:gap-4 lg:mb-12">
-      <div className="relative flex items-center w-full md:w-96">
+      <div className="relative flex items-center w-full xl:max-w-[526px] ">
         <img
           src={iconSearch}
           alt="Search Icon"
